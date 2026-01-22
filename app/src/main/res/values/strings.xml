@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SPEC: Eco Shopper</string>
+
+    <string name="default_web_client_id">745142284406-gjr2rnr84sb4ms78mq5jukf5l2f6um6o.apps.googleusercontent.com</string>
+
+    <string name="facebook_app_id">842499481989715</string>
+    <string name="fb_login_protocol_scheme">fb842499481989715</string>
+    <string name="facebook_client_token">0c8f00d58c405f83dd52331b29318324</string>
+
+    <string name="facebook_login_protocol_scheme">fb842499481989715</string>
+</resources>
